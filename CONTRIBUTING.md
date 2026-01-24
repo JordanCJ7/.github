@@ -1,95 +1,84 @@
-# ⚡ Welcome to the FURO Labs Ecosystem!
+# FURO Labs Global Contribution Guidelines
 
-We’re thrilled that you’re interested in contributing to our repositories! At **FURO Labs**, we pride ourselves on pragmatic engineering, senior-led development, and building digital products that scale. Whether you are a core team member, a partner, or an external contributor, this guide ensures our codebase remains clean, secure, and high-performance.
+Welcome to the **FURO Labs** engineering ecosystem. We prioritize pragmatic engineering, senior-led development, and high-performance digital products. This guide is designed to ensure that our collaborative process remains efficient and our codebases stay maintainable.
 
-This guide is designed to help you:
-- Understand how to contribute effectively to the project.
-- Follow best practices for branching, commits, and pull requests.
-- Ensure your contributions are reviewed and merged smoothly.
-
-Whether you’re a first-time contributor or a seasoned developer, this document provides clear instructions and helpful references to get started.
-
-> For general project setup, dependencies, and instructions to run the project locally, please check the [README](README.md)
+These guidelines apply to all repositories within the **FURO Labs** organization.
 
 ---
 
-## 🌿 Branching and Commit Conventions
+## Version Control and Branching Standards
 
-To maintain a "senior-led" engineering standard and a conflict-free history, we follow strict conventions.
+To maintain a conflict-free history and high code quality, we follow strict version control standards.
 
-### 📚 Useful Guides
+### Technical Reference
 
-* [Branch naming best practices](https://gist.github.com/jefffederman/1d492f98b8e3913a75ca)
-* [Conventional commits guide](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
+* [Branch Naming Best Practices](https://gist.github.com/jefffederman/1d492f98b8e3913a75ca)
+* [Conventional Commits Specification](https://www.conventionalcommits.org/)
 
-### 🛠 Workflow Rules
+### Workflow Rules
 
-* **Separate Branches:** Always create a separate branch for each feature, fix, or documentation change.
-* **Naming:** Use prefixes like `feat/`, `fix/`, `docs/`, or `refactor/` (e.g., `feat/ai-integration`).
-* **Clean History:** Avoid committing directly to `main`. Commits may be squashed during merge operations to keep the production timeline readable.
-
----
-
-## 🔀 Opening a Pull Request (**PR**)
-
-* PRs should be opened from `your fork`/`working branch` → the `main` branch of the FURO Labs repository.
-* **Focus:** Do not combine multiple unrelated changes. If you have three separate fixes, open three separate PRs.
-* **Description:** Provide a concise summary of the change. If the PR relates to an AI feature, mention if `genkit` flows were modified.
-* **Reference:** For detailed steps, see the [GitHub Pull Request Guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests).
+* **Branch Isolation:** Always create a separate branch for each feature, fix, or documentation change. Use standardized prefixes: `feat/`, `fix/`, `docs/`, or `refactor/` (e.g., `feat/ai-integration`).
+* **Main Branch Integrity:** Committing directly to the `main` branch is strictly prohibited.
+* **Atomic Commits:** Keep commits small and focused. To maintain a readable production timeline, commits may be squashed during merge operations at the maintainer's discretion.
 
 ---
 
-## ✅ Before Submitting Checklist
+## Pull Request (PR) Requirements
 
-Ensure your code meets the FURO Labs quality bar:
-
-* [ ] **Runs Locally:** Code runs without errors (`npm run dev`).
-* [ ] **TypeScript:** Passes type-checking (`npm run typecheck`).
-* [ ] **Linting:** Passes ESLint checks (`npm run lint`).
-* [ ] **Formatting:** Code formatted via Prettier (`npm run format` if available).
-* [ ] **Security:** No real secrets or Firebase keys are committed (use `.env.local`).
-* [ ] **Up to Date:** Branch is synced with the latest `main`.
-* [ ] **Assignment:** You have been assigned to the issue you are solving.
+* **Scope:** Do not combine multiple unrelated changes in a single PR. Each PR should address one specific issue or feature set.
+* **Targeting:** PRs should be opened from your working branch into the `main` branch (or the designated development branch) of the FURO Labs repository.
+* **Documentation:** Provide a concise summary of changes. If the PR modifies AI flows or Genkit configurations, explicitly state this in the description.
+* **Standard Procedures:** For detailed steps on the mechanics of a PR, refer to the [GitHub Pull Request Guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests).
 
 ---
 
-## 💡 Important Notes
+## Technical Quality Checklist
 
-### 👥 Contribution Priority
+Ensure your contribution meets the FURO Labs quality bar before submission:
 
-To ensure quality and maintain our product roadmap, contributions are reviewed in the following order:
+* [ ] **Local Execution:** Code runs without errors in the local development environment (`npm run dev`).
+* [ ] **Type Safety:** Passes all TypeScript type-checking (`npm run typecheck`).
+* [ ] **Linting:** Passes ESLint and project-specific styling checks (`npm run lint`).
+* [ ] **Security:** No secrets, API keys, or Firebase credentials are included in the commit history (utilize `.env.local`).
+* [ ] **Synchronization:** The branch is rebased or merged with the latest upstream changes.
+* [ ] **Authorization:** The relevant issue has been officially assigned to you.
 
-1. **Internal Dev Team:** Core FURO Labs engineers and project owners.
-2. **Partners & Clients:** Direct stakeholders and authorized collaborators.
-3. **External Contributors:** Community members are welcome! If an issue is open and unassigned for more than **3 days**, feel free to request it.
+---
 
-### 🛡 Security & Firebase
+## Organizational Policies
 
-We specialize in secure, cloud-native architectures. **Never** commit real Firebase credentials or API keys. Always use the provided `.env.example` as a template for your local environment.
+### Contribution Priority
 
-### 🎨 Visual Identity
+To ensure product roadmap integrity, contributions are reviewed in the following order:
 
-When contributing to the UI/UX, adhere to our brand guidelines:
+1. **Internal Development Team:** Core **FURO Labs** engineers and project owners.
+2. **Authorized Partners:** Direct stakeholders and authorized collaborators.
+3. **External Contributors:** Community members are welcome. If an issue remains unassigned for more than 7 business days, you may request assignment.
 
-* **Primary:** Futuristic Cyan (`#3BE2FF`)
-* **Accent:** Electric Purple (`#C452FF`)
+### Security and Data Privacy
+
+We specialize in secure, cloud-native architectures. **Never** commit real Firebase credentials or API keys. Utilize the provided `.env.example` as a template for your local environment configuration.
+
+### Visual Identity and UI/UX
+
+When contributing to user interfaces, adhere to the **FURO Labs** brand guidelines:
+
+* **Primary Color:** Futuristic Cyan (`#3BE2FF`)
+* **Accent Color:** Electric Purple (`#C452FF`)
 * **Background:** Dark Navy (`#121E29`)
-* **Font:** 'Space Grotesk' for headlines.
+* **Typography:** 'Space Grotesk' for headlines; clean sans-serif for body text.
 
 ---
 
-### ⚠️ Get Assigned Before Contributing
+## Assignment and Coordination
 
-Please comment on an open issue and wait for a team member to assign it to you before starting work. This prevents duplicate efforts and ensures your time is spent on high-priority tasks.
+**Get Assigned Before Contributing:**
+Please comment on an open issue and wait for a team member to assign it to you before starting work. This prevents duplicate efforts and ensures alignment with our current priorities.
 
-### 🗂️ Unassigned PRs
-
-PRs submitted without prior assignment or those that duplicate existing work may be closed or requested for heavy revision.
-
----
-
-### 🚀 Build, scale, and innovate. Let's make something legendary together. 🦊
+**Unassigned Pull Requests:**
+PRs submitted without prior assignment or those that duplicate existing work may be closed or requested for significant revision.
 
 ---
 
-**Questions?** Reach out at [furolabs@gmail.com](mailto:furolabs@gmail.com)
+**Questions?**
+Direct all technical inquiries to the engineering team at [furolabs@gmail.com](mailto:furolabs@gmail.com).
