@@ -41,3 +41,11 @@
 
 ## Safe Harbor
 - If you make a good-faith effort to comply with this policy, avoid privacy violations, and do not degrade or disrupt services, we will consider your research authorized and will not pursue legal action.
+
+## Disclosure & credit
+With your consent, Furo Labs may publicly credit you for responsibly reporting the issue. If you prefer anonymity, please state that in your report.
+
+## Contact
+Email: furolabs@gmail.com
+
+Thank you for helping us keep Furo Labs secure.
