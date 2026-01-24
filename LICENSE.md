@@ -4,7 +4,7 @@
 
 > [!WARNING]
 >
->This repository is **NOT** open-source. While the source code is publicly visible on GitHub to facilitate >development workflows and transparency, all rights are strictly reserved by **FURO Labs**. Public access to the >source code does not constitute a manual or implied grant of rights to use, copy, modify, or distribute the >software.
+>This repository is **NOT** open-source. While the source code is publicly visible on GitHub to facilitate >development workflows and transparency, all rights are strictly reserved by **FURO Labs**. Public access to the >source code does not constitute a manual or implied grant of rights to use, copy, modify, or distribute the software.
 
 ---
 
