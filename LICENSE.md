@@ -39,7 +39,7 @@ Any use of the software that violates the terms of this license automatically te
 
 ---
 
-### 📩 Contact & Inquiries
+### Contact & Inquiries
 
 For commercial licensing, permissions, or partnership inquiries, please contact:
 
