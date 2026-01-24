@@ -1,6 +1,6 @@
 # FURO Labs Source-Available License (FL-SAL)
 
-**Copyright © 2024 - 2026 FURO Labs. All rights reserved.**
+**Copyright © 2025 - 2026 FURO Labs. All rights reserved.**
 
 > [!WARNING]
 >
