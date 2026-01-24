@@ -26,7 +26,7 @@ Except as expressly authorized in writing by FURO Labs, any person or entity acc
 Permission to interact with this code is limited to:
 
 * **Authorized Contributors:** FURO Labs team members and authorized partners/contractors.
-* **Prospective Contributors:** Individuals intending to submit Pull Requests to this specific repository (subject to the [CONTRIBUTING.md](https://www.google.com/search?q=CONTRIBUTING.md) guidelines).
+* **Prospective Contributors:** Individuals intending to submit Pull Requests to this specific repository (subject to the [CONTRIBUTING.md](CONTRIBUTING.md) guidelines).
 * **Viewing/Education:** Public viewing of the code for educational or review purposes only.
 
 ### 4. No Warranty
@@ -39,7 +39,7 @@ Any use of the software that violates the terms of this license automatically te
 
 ---
 
-### 📩 Contact & Inquiries
+### Contact & Inquiries
 
 For commercial licensing, permissions, or partnership inquiries, please contact:
 
