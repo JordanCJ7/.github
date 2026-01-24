@@ -1,4 +1,4 @@
-# FURO Labs Global Contribution Guidelines
+# FURO Labs Contribution Guidelines
 
 Welcome to the **FURO Labs** engineering ecosystem. We prioritize pragmatic engineering, senior-led development, and high-performance digital products. This guide is designed to ensure that our collaborative process remains efficient and our codebases stay maintainable.
 
